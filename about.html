@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | TradeVault AI</title>
+    <meta name="description"
+        content="TradeVault AI was built by tradespeople, for tradespeople. Our mission is to break the subscription trap and give you ownership of your business software.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/sections.css">
+    <style>
+        /* Inline About Page Specific Styles */
+        .hero-about {
+            padding-top: 180px;
+            padding-bottom: 100px;
+            text-align: center;
+        }
+
+        .story-section {
+            padding: 80px 0;
+            background: linear-gradient(180deg, var(--bg-color) 0%, rgba(255, 255, 255, 0.02) 100%);
+        }
+
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .story-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .story-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--text-main);
+        }
+
+        .story-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .highlight-box {
+            background: rgba(123, 44, 191, 0.1);
+            border-left: 4px solid var(--secondary-color);
+            padding: 25px;
+            margin: 30px 0;
+            font-style: italic;
+            color: var(--text-main);
+        }
+
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .mission-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--surface-border);
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .mission-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--secondary-color);
+        }
+
+        .mission-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">TradeVault<span class="text-gradient">AI</span></a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#pricing">Pricing</a></li>
+                    <li><a href="about.html" class="active" style="color: var(--text-main);">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#demo" class="btn btn-primary">Watch Demo</a>
+                <button class="mobile-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- Hero Section -->
+    <section class="hero-about reveal">
+        <div class="container">
+            <h1 class="hero-title">Built by Trades, <br><span class="text-gradient">For Trades.</span></h1>
+            <p class="hero-subtitle">We got tired of renting our own data. So we built the solution.</p>
+        </div>
+    </section>
+
+    <!-- The Story -->
+    <section class="story-section reveal">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-content">
+                    <h2>The "Subscription Trap"</h2>
+                    <p class="story-text">
+                        For years, we watched as software companies promised to help tradespeople grow, only to shackle
+                        them with ever-increasing monthly fees.
+                        You build your client list, your invoice history, and your reputation inside <em>their</em>
+                        walled garden.
+                    </p>
+                    <p class="story-text">
+                        Stop paying the subscription? You lose access to <strong>your</strong> business. That didn't sit
+                        right with us.
+                    </p>
+                    <div class="highlight-box">
+                        "Your tools are yours. Your van is yours. Why isn't your software?"
+                    </div>
+                    <p class="story-text">
+                        We realized that the industry needed a fundamental shift. Not just another app, but a true asset
+                        that you can own, just like any other tool in your arsenal.
+                    </p>
+                </div>
+                <!-- Placeholder for future team image or conceptual graphic -->
+                <div class="story-visual glass-panel"
+                    style="height: 400px; display: flex; align-items: center; justify-content: center;">
+                    <span style="font-size: 5rem;">🛡️</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Mission -->
+    <section class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="text-gradient">Mission</span></h2>
+                <p class="section-subtitle">Three core values that drive everything we build.</p>
+            </div>
+
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <span class="mission-icon">🔐</span>
+                    <h3>True Ownership</h3>
+                    <p>We believe you should buy your software once and profit from it forever. No rent-seeking
+                        behavior.</p>
+                </div>
+                <div class="mission-card">
+                    <span class="mission-icon">🚀</span>
+                    <h3>Empowerment</h3>
+                    <p>We build tools that give the little guy the same firepower as the big corporations, without the
+                        overhead.</p>
+                </div>
+                <div class="mission-card">
+                    <span class="mission-icon">🤝</span>
+                    <h3>Community</h3>
+                    <p>We're building an ecosystem where tradespeople can support each other through our Partner Portal.
+                    </p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 80px;">
+                <h3 style="font-size: 2rem; margin-bottom: 30px;">Ready to join the revolution?</h3>
+                <a href="index.html#pricing" class="btn btn-primary btn-lg">View Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 TradeVault AI. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Discord</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
